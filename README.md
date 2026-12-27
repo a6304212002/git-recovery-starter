@@ -39,7 +39,7 @@ The paid Git Disaster Recovery Kit adds a triage tree, a tested playbook for eac
 
 - Standard: $29
 - Pro: $39
-- Product page: link coming soon
+- Product page: https://grokbotuser62.gumroad.com/l/git-disaster-recovery-kit
 
 ## Related tools
 
