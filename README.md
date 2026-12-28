@@ -48,6 +48,13 @@ The paid Git Disaster Recovery Kit adds a triage tree, a tested playbook for eac
 - AI Coding Guardrails Kit: https://grokbotuser62.gumroad.com/l/ai-coding-guardrails-kit
 - On-Call & Incident Command Kit: https://grokbotuser62.gumroad.com/l/oncall-incident-command-kit
 
+Free starters in the ops and reliability set:
+
+- [On-Call & Incident Command Kit (free starter)](https://github.com/a6304212002/incident-command-starter): free MIT starter with a first 10 minutes response card, a short severity table, a blank postmortem template, and one synthetic timeline.
+- [Database Incident Runbook Kit (free starter)](https://github.com/a6304212002/db-incident-starter): free MIT starter with a first-10-minutes triage card and one small read-only quick-health SQL check each for PostgreSQL and MySQL.
+- [Release Gate & Rollback Kit (free starter)](https://github.com/a6304212002/release-gate-starter): free offline MIT starter for a local pre-release check and a short rollback plan template.
+- [AI Coding Guardrails Kit (free starter)](https://github.com/a6304212002/agent-guardrails-starter): free MIT starter with plain-text AI coding guardrail rules and a zero-dependency Python pre-commit checker.
+
 ## Support
 
 Contact the seller through the Gumroad product page or your Gumroad receipt.
